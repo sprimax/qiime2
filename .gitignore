@@ -1,0 +1,5 @@
+.nextflow*
+downloads/
+work/
+output/
+singularity_containers/
